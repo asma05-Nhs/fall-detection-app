@@ -15,8 +15,7 @@ avec interface Streamlit.
 | `rapport_technique.md` | Mini Rapport|
 | `requirements.txt` | Dépendances Python |
 | `artifacts/` | Modèles, rapports, décisions et features générés (déjà entraînés ici) |
-| `data/` | UR Fall (profondeur + labels) et Daily Activity Recognition (CSV HAR) | (pas valable dans github car il sont 6.9GB)
-
+| `data/` | UR Fall (profondeur + labels) et Daily Activity Recognition (CSV HAR) (pas valable dans github car il sont 6.9GB) |
 ## Démarrage rapide
 
 ```bash
