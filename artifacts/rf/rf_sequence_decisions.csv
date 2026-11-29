@@ -1,0 +1,11 @@
+sequence,split,vraie_chute,niveau,alerte,proba_max,n_frames
+adl-05,test,False,Proches,True,0.8856966882423124,180
+adl-11,test,False,No Alert,False,0.5761750500452798,300
+adl-17,test,False,No Alert,False,0.8566968955025068,178
+adl-23,test,False,SAMU,True,0.8718555284227886,220
+adl-30,test,False,Proches,True,0.866173346186849,369
+adl-31,test,False,Proches,True,0.903916641190717,250
+fall-16,test,True,Proches,True,0.9490989237322064,55
+fall-18,test,True,Proches,True,0.9561065902012116,65
+fall-24,test,True,SAMU,True,0.9540195428200883,60
+fall-28,test,True,Proches,True,0.951856255854096,66

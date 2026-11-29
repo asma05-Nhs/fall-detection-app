@@ -1,0 +1,13 @@
+              precision    recall  f1-score   support
+
+   not_lying       0.95      0.84      0.89       855
+     falling       0.60      0.85      0.70       301
+       lying       0.98      0.92      0.95       492
+
+    accuracy                           0.87      1648
+   macro avg       0.84      0.87      0.85      1648
+weighted avg       0.90      0.87      0.88      1648
+
+[[720 135   0]
+ [ 34 256  11]
+ [  0  39 453]]

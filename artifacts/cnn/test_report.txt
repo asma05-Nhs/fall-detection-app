@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+   not_lying       0.92      0.95      0.94       950
+     falling       0.72      0.53      0.61       301
+       lying       0.88      0.96      0.92       492
+
+    accuracy                           0.88      1743
+   macro avg       0.84      0.81      0.82      1743
+weighted avg       0.87      0.88      0.87      1743
+
+Matrice de confusion (lignes=réel, colonnes=prédit) :
+[[904  44   2]
+ [ 77 160  64]
+ [  0  19 473]]
